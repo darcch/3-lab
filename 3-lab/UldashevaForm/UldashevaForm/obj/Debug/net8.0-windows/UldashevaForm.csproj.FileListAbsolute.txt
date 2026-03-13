@@ -1,0 +1,16 @@
+C:\Users\дарч\Desktop\ркис\3-lab\UldashevaForm\UldashevaForm\bin\Debug\net8.0-windows\UldashevaForm.exe
+C:\Users\дарч\Desktop\ркис\3-lab\UldashevaForm\UldashevaForm\bin\Debug\net8.0-windows\UldashevaForm.deps.json
+C:\Users\дарч\Desktop\ркис\3-lab\UldashevaForm\UldashevaForm\bin\Debug\net8.0-windows\UldashevaForm.runtimeconfig.json
+C:\Users\дарч\Desktop\ркис\3-lab\UldashevaForm\UldashevaForm\bin\Debug\net8.0-windows\UldashevaForm.dll
+C:\Users\дарч\Desktop\ркис\3-lab\UldashevaForm\UldashevaForm\bin\Debug\net8.0-windows\UldashevaForm.pdb
+C:\Users\дарч\Desktop\ркис\3-lab\UldashevaForm\UldashevaForm\obj\Debug\net8.0-windows\UldashevaForm.Form1.resources
+C:\Users\дарч\Desktop\ркис\3-lab\UldashevaForm\UldashevaForm\obj\Debug\net8.0-windows\UldashevaForm.csproj.GenerateResource.cache
+C:\Users\дарч\Desktop\ркис\3-lab\UldashevaForm\UldashevaForm\obj\Debug\net8.0-windows\UldashevaForm.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\дарч\Desktop\ркис\3-lab\UldashevaForm\UldashevaForm\obj\Debug\net8.0-windows\UldashevaForm.AssemblyInfoInputs.cache
+C:\Users\дарч\Desktop\ркис\3-lab\UldashevaForm\UldashevaForm\obj\Debug\net8.0-windows\UldashevaForm.AssemblyInfo.cs
+C:\Users\дарч\Desktop\ркис\3-lab\UldashevaForm\UldashevaForm\obj\Debug\net8.0-windows\UldashevaForm.csproj.CoreCompileInputs.cache
+C:\Users\дарч\Desktop\ркис\3-lab\UldashevaForm\UldashevaForm\obj\Debug\net8.0-windows\UldashevaForm.dll
+C:\Users\дарч\Desktop\ркис\3-lab\UldashevaForm\UldashevaForm\obj\Debug\net8.0-windows\refint\UldashevaForm.dll
+C:\Users\дарч\Desktop\ркис\3-lab\UldashevaForm\UldashevaForm\obj\Debug\net8.0-windows\UldashevaForm.pdb
+C:\Users\дарч\Desktop\ркис\3-lab\UldashevaForm\UldashevaForm\obj\Debug\net8.0-windows\UldashevaForm.genruntimeconfig.cache
+C:\Users\дарч\Desktop\ркис\3-lab\UldashevaForm\UldashevaForm\obj\Debug\net8.0-windows\ref\UldashevaForm.dll
